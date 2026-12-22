@@ -17,6 +17,7 @@ Jeu web 3D de course et de combat automobile dans un désert post-apocalyptique 
 - La clé de sauvegarde `dernier-bidon-v1` garde l’ancien nom : la changer effacerait les progressions.
 - Les réglages (vitesse, adhérence, dégâts, difficulté, lumière) sont dans `CONFIG`, les circuits dans `COURSES`.
 - Les niveaux Facile, Normal et Difficile sont dans `CONFIG.difficulte` (multiplicateurs).
+- Manette Xbox : `manette(dt)` (API Gamepad, disposition standard), menus par `viser()`, réglages dans `CONFIG.manette`. La manette seule ne peut pas activer le son : il faut un clic ou une touche.
 - Les voitures sont créées dans `creerVehicule`. Des modèles GLB pourront y être branchés.
 - Garde le jeu fluide sur un ordinateur portable courant.
 
